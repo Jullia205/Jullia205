@@ -11,7 +11,7 @@
 </p>
 
 ## 🌺 About me
-
+<br>
 <table>
   <tr>
     <td width="70%" valign="top">
@@ -26,9 +26,10 @@
     </td>
   </tr>
 </table>
+<br>
 
 ## 🌺 Technologies
-
+<br>
 <p align="center">
   <img src="https://img.shields.io/badge/Java-C877BF?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-C877BF?style=for-the-badge&logo=html5&logoColor=white" />
@@ -39,17 +40,9 @@
 </p>
 
 ## 🪻 Statistics
-
-<table align="center">
-  <tr>
-    <td width="50%">
-      <img width="100%" src="https://github-readme-stats.vercel.app/api?username=Jullia205&show_icons=true&theme=radical&hide_border=true&count_private=true&hide_rank=true&border_radius=10" />
-    </td>
-    <td width="50%">
-      <img width="100%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jullia205&theme=radical&hide_border=true&border_radius=10" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img width="50%" src="https://github-readme-streak-stats.herokuapp.com/?user=Jullia205&theme=radical&hide_border=true&border_radius=none" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Jullia205&theme=github-compact&hide_border=true" width="100%" />
