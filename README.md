@@ -32,6 +32,7 @@
 <br>
 <p align="center">
   <img src="https://img.shields.io/badge/Java-C877BF?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-C877BF?style=for-the-badge&logo=openjdk&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-C877BF?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-C877BF?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-C877BF?style=for-the-badge&logo=git&logoColor=white" />
